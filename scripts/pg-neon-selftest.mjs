@@ -76,7 +76,7 @@ const st = await req('GET', '/api/state');
 const stale = await req('PUT', '/api/state', { body: { state: st.data.state, baseVersion: st.data.version - 1 } });
 check(stale.status === 409 && stale.data.code === 'conflict', 'stale baseVersion → 409 conflict');
 const ex = await req('GET', '/api/export/json');
-check(ex.status === 200 && typeof ex.data === 'string' && ex.data.includes('PG 검증 목표'), 'export json');
+check(ex.status === 200 && ex.data && ex.data.app === 'one-thing' && ex.data.state.goal.title === 'PG 검증 목표', 'export json');
 const su = await req('POST', '/api/auth/signup', { body: { username: 'pg_selftest', password: 'selftest-1234' } });
 check(su.status === 201 && su.data.upgraded === true && su.data.state.goal.title === 'PG 검증 목표', 'signup upgrades guest workspace in pg');
 const li = await req('POST', '/api/auth/login', { token: null, body: { username: 'pg_selftest', password: 'selftest-1234' } });

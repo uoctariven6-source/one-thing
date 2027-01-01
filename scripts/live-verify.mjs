@@ -3,7 +3,7 @@
 import { chromium } from '/workspace/.tools/pw/node_modules/playwright-core/index.mjs';
 import { neon } from '@neondatabase/serverless';
 
-const BASE = process.env.LIVE_BASE || 'https://one-thing.onrender.com';
+const BASE = process.env.LIVE_BASE || 'https://one-thing-u07a.onrender.com';
 const EXE = '/workspace/.tools/pw/browsers/chromium_headless_shell-1148/chrome-linux/headless_shell';
 const SYSROOT = '/workspace/.tools/pw/sysroot/usr/lib/x86_64-linux-gnu:/workspace/.tools/pw/sysroot/lib/x86_64-linux-gnu';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

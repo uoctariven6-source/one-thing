@@ -3,9 +3,9 @@
 > 목표 하나 · 솔직한 이유 · 병목 찾기 · 환경과 집중
 > 원하는 것을 얻는 4단계 실행 실천기 (YouTube 「돈이든 외모든 뭐든지 원하는 걸 얻는 가장 기막힌 방법」의 시스템을 매일 쓰는 도구로)
 
-- **라이브**: https://one-thing.onrender.com (Render Free · Virginia US East)
+- **라이브**: https://one-thing-u07a.onrender.com (Render Free · Virginia US East · 서비스 `one-thing` / `srv-dcroalajnfac739h8dq0`)
 - **저장소**: https://github.com/uoctariven6-source/one-thing (public, `main`)
-- **DB**: Neon Postgres 무료 (프로젝트 `one-thing`, AWS US East 1) — `ot_accounts` · `ot_workspaces` · `ot_sessions` 테이블만 사용
+- **DB**: Neon Postgres 무료 (프로젝트 `one-thing` · `crimson-morning-65863084` · AWS US East 1 N. Virginia) — `ot_accounts` · `ot_workspaces` · `ot_sessions` 테이블만 사용
 - **스택**: Node.js 20 + Express + `pg` + 바닐라 ES 모듈. 빌드 도구 없음.
 
 ---
