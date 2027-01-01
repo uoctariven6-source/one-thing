@@ -1,0 +1,20 @@
+{
+  "name": "ONE THING — 하나만",
+  "short_name": "ONE THING",
+  "description": "목표 하나 · 솔직한 이유 · 병목 찾기 · 환경과 집중. 원하는 것을 얻는 4단계 실행 실천기.",
+  "lang": "ko",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F6F6F3",
+  "theme_color": "#F6F6F3",
+  "categories": ["productivity", "lifestyle", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png?v=1.0.0", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png?v=1.0.0", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png?v=1.0.0", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

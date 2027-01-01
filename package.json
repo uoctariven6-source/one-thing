@@ -1,0 +1,21 @@
+{
+  "name": "one-thing",
+  "version": "1.0.0",
+  "description": "ONE THING — 목표 하나 · 솔직한 이유 · 병목 찾기 · 환경과 집중. 4단계 실행 실천기.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run-tests.mjs",
+    "e2e": "node test/e2e.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "license": "MIT"
+}
